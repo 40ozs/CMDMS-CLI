@@ -1,0 +1,1 @@
+function Import-CloudShortcutCatalog{ $p=Join-Path $script:ModuleRoot 'Data/shortcuts.json'; (Get-Content $p -Raw|ConvertFrom-Json) }

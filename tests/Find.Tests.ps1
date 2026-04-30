@@ -1,0 +1,1 @@
+Describe 'Find'{It 'Works'{Find-CloudShortcut azure | Should -Not -BeNullOrEmpty}}

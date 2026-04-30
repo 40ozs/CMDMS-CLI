@@ -1,0 +1,38 @@
+[
+  {
+    "name": "azure",
+    "description": "Azure Portal",
+    "url": "https://portal.azure.com",
+    "category": "Azure",
+    "tags": [
+      "azure"
+    ],
+    "aliases": [
+      "az"
+    ]
+  },
+  {
+    "name": "entra",
+    "description": "Entra Admin",
+    "url": "https://entra.microsoft.com",
+    "category": "Identity",
+    "tags": [
+      "entra"
+    ],
+    "aliases": [
+      "aad"
+    ]
+  },
+  {
+    "name": "intune",
+    "description": "Intune",
+    "url": "https://intune.microsoft.com",
+    "category": "Endpoint",
+    "tags": [
+      "intune"
+    ],
+    "aliases": [
+      "mem"
+    ]
+  }
+]

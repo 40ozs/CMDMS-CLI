@@ -1,0 +1,1 @@
+@{ RootModule='CloudShortcuts.psm1'; ModuleVersion='0.1.0'; PowerShellVersion='7.0'; FunctionsToExport=@('Find-CloudShortcut','Open-CloudShortcut') }

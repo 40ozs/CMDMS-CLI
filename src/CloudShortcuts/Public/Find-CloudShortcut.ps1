@@ -1,0 +1,1 @@
+function Find-CloudShortcut{param([string]$Query)Find-CloudShortcutMatch -Catalog $script:Catalog -Query $Query}

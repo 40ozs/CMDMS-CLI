@@ -1,0 +1,1 @@
+function Find-CloudShortcutMatch{param($Catalog,$Query) $Catalog|?{ $_.name -like "*$Query*" -or $_.aliases -contains $Query }}

@@ -1,0 +1,1 @@
+function Open-CloudShortcut{param([string]$Shortcut) $r=Find-CloudShortcut $Shortcut|select -first 1; if(!$r){throw}; Start-Process $r.Url; $r}
